@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+    <link rel="stylesheet" href="style.css">
+</head>
+    <img hrc
+
+<body>
+     <nav>
+        <ul>
+            <li><a href="jus/jus.html">JUS</a></li><br>
+            <li><a href="patisserie.html">PATISERIE</a></li><br>
+            <li><a href="/viande">VIANDE</a></li> <br>
+            <li><a href="bierre.html">BIERE</a></li>
+        </ul>
+    </nav>
+    <div id="contenu">
+        <h2 id="titre1">FAUGET RESTAURANT</h2>
+
+        <div class="forme">
+            <form>
+                <label for="fname">NOM:</label><br>
+                <input type="text" id="fname" name="fname"><br>
+                <label for="lname">PRENOM:</label><br>
+                <input type="text" id="lname" name="lname"><br>
+                <label for="num">TELEPHONE</label><br>
+                <input type="int" id="num" name="num"><br>
+                <button id="buton" class="mytestbtn">inscrivez-vous</button>
+            </form>
+
+        </div>
+
+
+
+        <div>
+            <h1>
+                A PROPOS DE FAUGET
+            </h1>
+            <p>
+                Bienvenue au restaurant FAUGET, un lieu chaleureux où nous servons des plats délicieux
+                préparés avec des ingrédients frais. Notre objectif est de vous offrir une expérience
+                culinaire inoubliable
+            </p>
+            
+            <img id="image1" src="{{ url_for('static', filename='public_img/images/PHOTO.jng') }}" alt="PHOTO">>
+
+     
+</body>
+
+</html>
